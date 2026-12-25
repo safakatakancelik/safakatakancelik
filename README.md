@@ -6,7 +6,7 @@ I'm Atakan as in Safak Atakan Celik
 - 💡 Exceptionally interested in statistics, languages, NLP, communications, neural networks, brains, nervous systems.
 - 🤖 Supporting a collaborative future of humans and machines with realistic steps. 
 - 🌱 Always be learning.
-- 👯 Looking to collaborate on side projects to make education accessible.
+- 👯 Looking to collaborate on side projects.
 - 👾 Curious about: Future of VR, AR, and how things would happen if we were to discover new intelligent species?
 
 - 📫 To reach me use: www.linkedin.com/in/safakatakancelik or safakatakancelik@gmail.com
